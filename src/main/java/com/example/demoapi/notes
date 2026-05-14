@@ -1,0 +1,8 @@
+
+1. Constructor is the msot preffered way to do DI
+2. if two or more bean of same class is there , spring cant find which
+object to choose , so we make qualifers which distinguish two of the objects
+3.if primary used then on two or more without any qualifer if will choose priority one
+4. Conditional property can also be used when we need condition based object
+5. you can use optional when you need to write implementation but not really use it for the bean
+6. Enviorment variable can also be used for conditional bean , which is better as you only need to chnage variable which can be done easily even in e2c buckets etc.

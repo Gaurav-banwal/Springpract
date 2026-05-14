@@ -1,0 +1,7 @@
+1. when we import two dependency
+namely
+//     implementation 'org.springframework.data:spring-data-jdbc'
+     implementation 'com.h2database:h2'
+
+     1st library is to convert SQl - > oops language like findbyId(1) ,it uses Object relation mapping framework
+     2nd one is api h2 , which is used for SQL database implementation

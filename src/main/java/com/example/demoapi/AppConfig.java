@@ -7,10 +7,11 @@ import org.springframework.context.annotation.Configuration;
 @Configuration
 public class AppConfig {
 
-    @Bean
-    public PaymentService paymentService(){
-        return new PaymentService();
-    }
+//    @Bean
+//    public PaymentService paymentService(){
+//        return new PaymentService();
+//    }
+
 
 
 }

@@ -1,0 +1,16 @@
+package com.example.demoapi.impl;
+
+import com.example.demoapi.NotificationService;
+import org.springframework.beans.factory.annotation.Qualifier;
+import org.springframework.boot.autoconfigure.condition.ConditionalOnProperty;
+import org.springframework.stereotype.Component;
+
+@Component
+@Qualifier("SmsNotif")
+//@ConditionalOnProperty(name = "notification.type",havingValue = "sms")
+public class SmsNotificationService implements NotificationService {
+    @Override
+    public void send(String message) {
+        System.out.println("sms .. sending "+message);
+    }
+}
